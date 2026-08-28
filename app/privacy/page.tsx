@@ -36,7 +36,7 @@ export default function Privacy() {
             Privacy Policy
           </h1>
 
-          <p className="mt-4 text-zinc-400">Last updated: August 19, 2026</p>
+          <p className="mt-4 text-zinc-400">Last updated: August 28, 2026</p>
         </div>
 
         <div className="space-y-12 text-zinc-300">
@@ -160,6 +160,7 @@ export default function Privacy() {
               <p>• Provide social and community features.</p>
               <p>• Moderate social posts and comments.</p>
               <p>• Protect the safety and integrity of the service.</p>
+              <p>• Verify that requests to protected Firebase services come from an authorized version of the Locked In application and help prevent abuse.</p>
               <p>• Maintain and operate the application.</p>
               <p>• Respond to support requests.</p>
             </div>
@@ -247,16 +248,24 @@ export default function Privacy() {
                 </h3>
 
                 <p className="mt-2 leading-8">
-                  Locked In uses Firebase services provided by Google,
-                  including Firebase Authentication, Cloud Firestore, and
-                  Firebase Cloud Functions.
+                  Locked In uses Firebase services provided by Google, 
+                  including Firebase Authentication, Cloud Firestore, Firebase Cloud Functions, 
+                  and Firebase App Check.
                 </p>
 
                 <p className="mt-2 leading-8">
-                  Firebase Authentication is used for account authentication,
-                  Cloud Firestore is used to store application and user data,
-                  and Firebase Cloud Functions are used to provide backend
-                  functionality.
+                  Firebase Authentication is used for account authentication, 
+                  Cloud Firestore is used to store application and user data, 
+                  and Firebase Cloud Functions are used to provide backend functionality. 
+                  Firebase App Check, using Apple's App Attest service, helps protect our Firebase 
+                  resources from unauthorized or abusive requests by verifying that requests 
+                  originate from the authentic Locked In application.
+                </p>
+
+                <p className="mt-2 leading-8">
+                  When Firebase App Check is used, Firebase may process App Attest attestation 
+                  and assertion objects, as well as the Firebase user agent, to verify the 
+                  authenticity of requests and protect our services from abuse.
                 </p>
               </div>
 
