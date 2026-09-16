@@ -18,6 +18,9 @@ export default function Terms() {
             <Link href="/support" className="transition hover:text-white">
               Support
             </Link>
+            <Link href="/terms" className="transition hover:text-white">
+              Terms & Conditions
+            </Link>
           </nav>
         </div>
       </header>
@@ -452,6 +455,9 @@ export default function Terms() {
 
             <Link href="/support" className="transition hover:text-white">
               Support
+            </Link>
+            <Link href="/terms" className="transition hover:text-white">
+              Terms & Conditions
             </Link>
           </div>
         </div>
