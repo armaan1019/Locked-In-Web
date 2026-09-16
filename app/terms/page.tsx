@@ -18,7 +18,7 @@ export default function Terms() {
             <Link href="/support" className="transition hover:text-white">
               Support
             </Link>
-            <Link href="/terms" className="transition hover:text-white">
+            <Link href="/terms" className="text-white">
               Terms & Conditions
             </Link>
           </nav>
@@ -448,7 +448,7 @@ export default function Terms() {
           <div className="flex gap-5">
             <Link
               href="/privacy"
-              className="text-zinc-300 transition hover:text-white"
+              className="transition hover:text-white"
             >
               Privacy Policy
             </Link>
@@ -456,7 +456,7 @@ export default function Terms() {
             <Link href="/support" className="transition hover:text-white">
               Support
             </Link>
-            <Link href="/terms" className="transition hover:text-white">
+            <Link href="/terms" className="text-zinc-300 text-white">
               Terms & Conditions
             </Link>
           </div>
