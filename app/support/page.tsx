@@ -18,6 +18,9 @@ export default function Support() {
             <Link href="/support" className="text-white">
               Support
             </Link>
+            <Link href="/terms" className="transition hover:text-white">
+              Terms & Conditions
+            </Link>
           </nav>
         </div>
       </header>
@@ -133,6 +136,9 @@ export default function Support() {
               className="text-zinc-300 transition hover:text-white"
             >
               Support
+            </Link>
+            <Link href="/terms" className="transition hover:text-white">
+              Terms & Conditions
             </Link>
           </div>
         </div>
